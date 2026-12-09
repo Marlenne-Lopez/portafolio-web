@@ -1,0 +1,496 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Portafolio profesional de Marlenne Danelly López Damián - Ingeniería en Sistemas Computacionales, Redes, Monitoreo de Infraestructura y Desarrollo Web." />
+  <title>Marlenne López Damián | Ingeniería en Sistemas &amp; Redes</title>
+
+  <!-- Tipografías Google Fonts: Syne (Editorial), Inter (UI) y JetBrains Mono (Técnico) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=JetBrains+Mono:wght@400;500&family=Syne:wght@600;700;800&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <!-- Capa de textura granulada y orbes de luz morada estilo editorial -->
+  <div class="grain-overlay" aria-hidden="true"></div>
+  <div class="ambient-glow glow-top" aria-hidden="true"></div>
+  <div class="ambient-glow glow-mid" aria-hidden="true"></div>
+
+  <!-- Navegación Principal -->
+  <header class="site-header">
+    <div class="container nav-container">
+      <a href="#inicio" class="brand-logo" aria-label="Inicio Marlenne López">
+        <span class="brand-dot"></span>
+        <span>MLD<span class="text-accent">.sys</span></span>
+      </a>
+
+      <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="primaryNav" aria-label="Abrir menú de navegación">
+        <span></span>
+        <span></span>
+      </button>
+
+      <nav class="primary-nav" id="primaryNav" aria-label="Navegación principal">
+        <ul>
+          <li><a href="#proyectos">Proyectos</a></li>
+          <li><a href="#stack">Stack Técnico</a></li>
+          <li><a href="#trayectoria">Trayectoria</a></li>
+          <li><a href="#contacto" class="nav-cta">Contacto</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="inicio">
+    <!-- 1. HERO / PRESENTACIÓN DE ALTO IMPACTO -->
+    <section class="hero-section">
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <div class="status-pill">
+            <span class="pulse-dot"></span>
+            <span>Disponible para Residencias Prof. (Ago 2027) &amp; NOC Jr.</span>
+          </div>
+
+          <h1 class="hero-title">
+            Marlenne Danelly<br />
+            <span class="gradient-text">López Damián</span>
+          </h1>
+
+          <p class="hero-role">Ingeniería en Sistemas Computacionales · Especialidad en Redes e Infraestructura</p>
+
+          <p class="hero-value">
+            Diseño topologías de red escalables, diagnostico fallas de conectividad y desarrollo sistemas web centralizados con Python, SQL Server, PRTG y Cisco Packet Tracer.
+          </p>
+
+          <div class="hero-actions">
+            <a href="docs/CV_Marlenne_Lopez_Damian.pdf" download="CV_Marlenne_Lopez_Damian.pdf" class="btn btn-primary">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+              Descargar CV (PDF)
+            </a>
+            <a href="#contacto" class="btn btn-secondary">Contactar</a>
+            <a href="https://github.com/Marlenne-Lopez/portafolio-web.git" target="_blank" rel="noopener noreferrer" class="btn btn-ghost" aria-label="Perfil de GitHub">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0 0 24 12c0-6.63-5.37-12-12-12z"/></svg>
+              GitHub
+            </a>
+          </div>
+        </div>
+
+        <aside class="hero-card" aria-label="Resumen técnico rápido">
+          <div class="card-header-bar">
+            <span class="dot red"></span>
+            <span class="dot yellow"></span>
+            <span class="dot green"></span>
+            <span class="terminal-label">sysinfo — irapuato.mx</span>
+          </div>
+          <dl class="spec-list">
+            <div>
+              <dt>Institución</dt>
+              <dd>ITESI · Ing. Sistemas Computacionales</dd>
+            </div>
+            <div>
+              <dt>Promedio Académico</dt>
+              <dd>87 / 100 (Sin materias reprobadas)</dd>
+            </div>
+            <div>
+              <dt>Enfoque Técnico</dt>
+              <dd>Redes, Monitoreo NOC &amp; Backend SQL</dd>
+            </div>
+            <div>
+              <dt>Ubicación</dt>
+              <dd>Irapuato, Guanajuato, México</dd>
+            </div>
+          </dl>
+        </aside>
+      </div>
+    </section>
+
+    <!-- 2. CATÁLOGO DE PROYECTOS -->
+    <section id="proyectos" class="section">
+      <div class="container">
+        <header class="section-header">
+          <span class="section-tag">01 / PROYECTOS SELECCIONADOS</span>
+          <h2 class="section-title">Ingeniería aplicada a problemas reales</h2>
+          <p class="section-subtitle">Sistemas desarrollados de forma individual integrando bases de datos relacionales, monitoreo activo y enrutamiento de redes.</p>
+        </header>
+
+        <div class="projects-grid">
+          <!-- PROYECTO 1: ESTRELLA (CON MODAL DE ARQUITECTURA) -->
+          <article class="project-card featured-project">
+            <div class="project-media">
+              <span class="featured-badge">Proyecto Estrella · Vista de Arquitectura</span>
+              <img src="assets/img/casa-hogar-donaciones.jpg" alt="Panel de control y métricas del Sistema Web de Donaciones para Casa Hogar" loading="lazy" />
+            </div>
+            <div class="project-body">
+              <div class="project-meta">
+                <span>2026</span>
+                <span>·</span>
+                <span>Desarrollo Full Stack &amp; BD</span>
+              </div>
+              <h3 class="project-title">Sistema Web para Control de Donaciones e Inventario — Casa Hogar</h3>
+              <p class="project-desc">
+                Sustituyó el control manual en papel por una plataforma web centralizada con control de acceso por roles (Administrador y Personal Operativo), trazabilidad de entradas/salidas y alertas automáticas de stock mínimo.
+              </p>
+              <ul class="tech-tags" aria-label="Tecnologías utilizadas">
+                <li>Python</li>
+                <li>SQL Server / MySQL</li>
+                <li>HTML5 &amp; CSS3</li>
+                <li>RBAC Auth</li>
+                <li>Chart.js</li>
+              </ul>
+              <div class="project-links">
+                <button type="button" class="btn btn-primary btn-sm" id="openArchitectureModal">
+                  Ver Arquitectura y Retos
+                </button>
+                <a href="https://github.com/Marlenne-Lopez/portafolio-web.git" target="_blank" rel="noopener noreferrer" class="btn btn-ghost btn-sm">
+                  Código GitHub ↗
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!-- PROYECTO 2: MONITOREO Y GESTIÓN DE FALLAS -->
+          <article class="project-card">
+            <div class="project-media">
+              <img src="assets/img/monitoreo-prtg.jpg" alt="Sensor de promedio de carga SSH v2 en PRTG Network Monitor supervisando servidor Ubuntu" loading="lazy" />
+            </div>
+            <div class="project-body">
+              <div class="project-meta">
+                <span>2026</span>
+                <span>·</span>
+                <span>Infraestructura &amp; Monitoreo</span>
+              </div>
+              <h3 class="project-title">Monitoreo y Gestión de Fallas en Red Cliente-Servidor</h3>
+              <p class="project-desc">
+                Implementación de Windows Server 2022 supervisando un servidor Ubuntu mediante sensores SNMP, SSH e ICMP en PRTG, complementado con descubrimiento de hosts en Nmap/Zenmap e inspección de paquetes SSHv2, DNS y HTTP en Wireshark.
+              </p>
+              <ul class="tech-tags" aria-label="Tecnologías utilizadas">
+                <li>PRTG Monitor</li>
+                <li>Wireshark</li>
+                <li>Nmap / Zenmap</li>
+                <li>SNMP &amp; SSHv2</li>
+                <li>Ubuntu &amp; Win Server</li>
+              </ul>
+              <div class="project-links">
+                <a href="https://github.com/" target="_blank" rel="noopener noreferrer" class="btn btn-secondary btn-sm">
+                  Documentación en GitHub ↗
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!-- PROYECTO 3: DISEÑO Y ENRUTAMIENTO MULTI-SEGMENTO -->
+          <article class="project-card">
+            <div class="project-media">
+              <img src="assets/img/cisco-vlsm.jpg" alt="Topología de red multi-segmento en Cisco Packet Tracer con subredes VLSM y enlaces seriales" loading="lazy" />
+            </div>
+            <div class="project-body">
+              <div class="project-meta">
+                <span>2026</span>
+                <span>·</span>
+                <span>Conmutación y Enrutamiento</span>
+              </div>
+              <h3 class="project-title">Diseño y Enrutamiento de Red Multi-Segmento con VLSM</h3>
+              <p class="project-desc">
+                Arquitectura de red de 3 y 4 routers con enlaces seriales WAN y segmentos LAN dimensionados mediante VLSM (hasta 4,170 hosts). Implementación de enrutamiento estático y protocolos dinámicos OSPF, EIGRP y RIP con 100% de conectividad ICMP.
+              </p>
+              <ul class="tech-tags" aria-label="Tecnologías utilizadas">
+                <li>Cisco Packet Tracer</li>
+                <li>VLSM Subnetting</li>
+                <li>OSPF / EIGRP / RIP</li>
+                <li>Rutas Estáticas</li>
+                <li>ICMP / Serial WAN</li>
+              </ul>
+              <div class="project-links">
+                <a href="https://github.com/Marlenne-Lopez/portafolio-web.git" target="_blank" rel="noopener noreferrer" class="btn btn-secondary btn-sm">
+                  Topologías en GitHub ↗
+                </a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. STACK TECNOLÓGICO Y HABILIDADES -->
+    <section id="stack" class="section section-alt">
+      <div class="container">
+        <header class="section-header">
+          <span class="section-tag">02 / COMPETENCIAS TÉCNICAS</span>
+          <h2 class="section-title">Stack Tecnológico</h2>
+          <p class="section-subtitle">Herramientas, protocolos y entornos de desarrollo organizados por dominio operativo.</p>
+        </header>
+
+        <div class="stack-grid">
+          <article class="stack-card">
+            <h3>Redes y Monitoreo</h3>
+            <ul class="skill-pills">
+              <li>Cisco Packet Tracer</li>
+              <li>Subnetting / VLSM</li>
+              <li>OSPF · EIGRP · RIP</li>
+              <li>SNMP · SSH · ICMP</li>
+              <li>PRTG Network Monitor</li>
+              <li>Wireshark</li>
+              <li>Nmap / Zenmap</li>
+            </ul>
+          </article>
+
+          <article class="stack-card">
+            <h3>Sistemas Operativos e Infraestructura</h3>
+            <ul class="skill-pills">
+              <li>Windows Server 2022</li>
+              <li>Ubuntu Server (Linux)</li>
+              <li>VirtualBox</li>
+              <li>Mantenimiento Preventivo y Correctivo</li>
+              <li>Diagnóstico de Periféricos</li>
+            </ul>
+          </article>
+
+          <article class="stack-card">
+            <h3>Desarrollo Web y Programación</h3>
+            <ul class="skill-pills">
+              <li>Python</li>
+              <li>HTML5 &amp; CSS3</li>
+              <li>JavaScript (ES6+)</li>
+              <li>C# (Windows Forms)</li>
+              <li>Ensamblador (PIC16F877A)</li>
+            </ul>
+          </article>
+
+          <article class="stack-card">
+            <h3>Bases de Datos y Herramientas</h3>
+            <ul class="skill-pills">
+              <li>SQL Server</li>
+              <li>MySQL / Adminer</li>
+              <li>Modelado Relacional</li>
+              <li>Git &amp; GitHub</li>
+              <li>VS Code &amp; Visual Studio</li>
+              <li>MPLAB &amp; Proteus</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. TRAYECTORIA Y FORMACIÓN -->
+    <section id="trayectoria" class="section">
+      <div class="container">
+        <header class="section-header">
+          <span class="section-tag">03 / FORMACIÓN &amp; EXPERIENCIA</span>
+          <h2 class="section-title">Trayectoria Académica y Operativa</h2>
+        </header>
+
+        <div class="timeline-grid">
+          <div class="timeline-column">
+            <h3 class="column-heading">Educación y Certificaciones</h3>
+            <div class="timeline-list">
+              <article class="timeline-item">
+                <span class="timeline-date">2023 — Dic 2027 (Esperada)</span>
+                <h4>Ingeniería en Sistemas Computacionales</h4>
+                <p class="timeline-org">Instituto Tecnológico Superior de Irapuato (ITESI)</p>
+                <p>Promedio general: <strong>87/100</strong> sin materias reprobadas. Especialidad en Redes (inicio en 8.º semestre). Formación sólida en Conmutación y Enrutamiento, Sistemas Operativos y Bases de Datos.</p>
+              </article>
+
+              <article class="timeline-item">
+                <span class="timeline-date">2026</span>
+                <h4>Certificación: Administrador de Base de Datos</h4>
+                <p class="timeline-org">Capacítate para el empleo</p>
+                <p>Diseño de esquemas normalizados, integridad referencial, consultas SQL y optimización de almacenamiento.</p>
+              </article>
+
+              <article class="timeline-item">
+                <span class="timeline-date">2026</span>
+                <h4>Certificación: Programador de Microcontroladores</h4>
+                <p class="timeline-org">Capacítate para el empleo</p>
+                <p>Arquitectura de hardware, programación en bajo nivel, manejo de interrupciones y simulación en Proteus.</p>
+              </article>
+            </div>
+          </div>
+
+          <div class="timeline-column">
+            <h3 class="column-heading">Experiencia y Liderazgo</h3>
+            <div class="timeline-list">
+              <article class="timeline-item">
+                <span class="timeline-date">Concluido: Diciembre 2026</span>
+                <h4>Auxiliar de Soporte Técnico y Administrativo (Servicio Social)</h4>
+                <p class="timeline-org">Escuela Primaria · Irapuato, Gto.</p>
+                <p>Mantenimiento preventivo y correctivo a equipos de cómputo, proyectores e impresoras en aulas y dirección, además de digitalización y organización de expedientes institucionales.</p>
+              </article>
+
+              <article class="timeline-item">
+                <span class="timeline-date">2024 — Presente</span>
+                <h4>Coordinadora Operativa de Planogramas</h4>
+                <p class="timeline-org">HEB · Irapuato, Gto.</p>
+                <p>Coordinación de cuadrillas, asignación estratégica de cargas de trabajo, capacitación de personal de nuevo ingreso y validación de estándares operativos bajo presión.</p>
+              </article>
+
+              <article class="timeline-item">
+                <span class="timeline-date">2025 — Presente</span>
+                <h4>Fundadora y Administradora</h4>
+                <p class="timeline-org">Mar de Hilos · Emprendimiento</p>
+                <p>Gestión integral de cotizaciones personalizadas, control de inventario de insumos y estrategia digital de ventas.</p>
+              </article>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. FORMULARIO DE CONTACTO Y ENLACES PROFESIONALES -->
+    <section id="contacto" class="section section-alt">
+      <div class="container contact-grid">
+        <div class="contact-info">
+          <span class="section-tag">04 / CONECTEMOS</span>
+          <h2 class="section-title">¿Buscas talento para tu equipo de Redes o TI?</h2>
+          <p class="contact-lead">
+            Abierta a oportunidades de <strong>Residencias Profesionales (a partir de agosto 2027)</strong>, posiciones Jr. como <strong>Analista NOC / Soporte de Redes</strong> o proyectos de desarrollo web.
+          </p>
+
+          <ul class="contact-details">
+            <li>
+              <span class="detail-label">Correo electrónico</span>
+              <a href="mailto:marlennelopez616@gmail.com">marlennelopez616@gmail.com</a>
+            </li>
+            <li>
+              <span class="detail-label">Teléfono / WhatsApp</span>
+              <a href="tel:+524623339321">+52 462 333 9321</a>
+            </li>
+            <li>
+              <span class="detail-label">Ubicación</span>
+              <span>Irapuato, Guanajuato, México</span>
+            </li>
+          </ul>
+
+          <div class="social-links">
+            <a href="https://github.com/Marlenne-Lopez/portafolio-web.git" target="_blank" rel="noopener noreferrer" class="social-chip">GitHub ↗</a>
+            <a href="https://www.linkedin.com/" target="_blank" rel="noopener noreferrer" class="social-chip">LinkedIn ↗</a>
+          </div>
+        </div>
+
+        <form class="contact-form" id="contactForm" novalidate>
+          <div class="form-group">
+            <label for="name">Nombre completo *</label>
+            <input type="text" id="name" name="name" placeholder="Ej. Ing. Carlos Mendoza" required />
+            <small class="error-msg" id="nameError"></small>
+          </div>
+
+          <div class="form-group">
+            <label for="email">Correo electrónico profesional *</label>
+            <input type="email" id="email" name="email" placeholder="nombre@empresa.com" required />
+            <small class="error-msg" id="emailError"></small>
+          </div>
+
+          <div class="form-group">
+            <label for="subject">Motivo de contacto *</label>
+            <select id="subject" name="subject" required>
+              <option value="">Selecciona una opción...</option>
+              <option value="residencias">Residencias Profesionales (Ago 2027)</option>
+              <option value="vacante">Vacante NOC Jr. / Soporte de Redes</option>
+              <option value="proyecto">Proyecto Web / Colaboración</option>
+            </select>
+            <small class="error-msg" id="subjectError"></small>
+          </div>
+
+          <div class="form-group">
+            <label for="message">Mensaje *</label>
+            <textarea id="message" name="message" rows="4" placeholder="Cuéntame sobre la vacante, el equipo o el proyecto..." required></textarea>
+            <small class="error-msg" id="messageError"></small>
+          </div>
+
+          <button type="submit" class="btn btn-primary btn-full">Enviar mensaje</button>
+          <p class="form-feedback" id="formFeedback" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-content">
+      <p>© 2026 Marlenne Danelly López Damián · Irapuato, Guanajuato.</p>
+      <p class="footer-note">Diseñado y desarrollado con HTML5 semántico, CSS3 y JavaScript Vanilla.</p>
+    </div>
+  </footer>
+
+  <!-- MODAL DE ARQUITECTURA (PROYECTO ESTRELLA) -->
+  <div class="modal-backdrop" id="architectureModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle" hidden>
+    <div class="modal-dialog">
+      <button type="button" class="modal-close" id="closeArchitectureModal" aria-label="Cerrar ventana de arquitectura">&times;</button>
+
+      <header class="modal-header">
+        <span class="section-tag">ARQUITECTURA DEL SISTEMA · CASO DE ESTUDIO</span>
+        <h2 id="modalTitle">Sistema Web de Control de Donaciones e Inventario — Casa Hogar</h2>
+      </header>
+
+      <div class="modal-content">
+        <!-- Diagrama de flujo arquitectónico limpio -->
+        <div class="arch-flow" aria-label="Capas de arquitectura del sistema">
+          <div class="arch-node">
+            <strong>1. Capa de Presentación</strong>
+            <span>HTML5 · CSS3 · Chart.js</span>
+            <p>Vistas diferenciadas por rol con filtros en tiempo real y alertas visuales.</p>
+          </div>
+          <div class="arch-arrow" aria-hidden="true">→</div>
+          <div class="arch-node">
+            <strong>2. Lógica de Negocio (Backend)</strong>
+            <span>Python · Sesiones RBAC</span>
+            <p>Validación de privilegios (Jefe vs. Operativo) y actualización transaccional de stock.</p>
+          </div>
+          <div class="arch-arrow" aria-hidden="true">→</div>
+          <div class="arch-node">
+            <strong>3. Persistencia Relacional</strong>
+            <span>SQL Server / MySQL (InnoDB)</span>
+            <p>Esquema <code>casa_hogar_db</code> con 5 tablas normalizadas e integridad referencial.</p>
+          </div>
+        </div>
+
+        <div class="modal-details-grid">
+          <div>
+            <h3>Diseño de Base de Datos (<code>casa_hogar_db</code>)</h3>
+            <p>Modelo relacional estructurado en 5 entidades principales con cotejamiento <code>utf8mb4_unicode_ci</code>:</p>
+            <ul>
+              <li><strong><code>categorias</code> y <code>items</code>:</strong> Catálogo de insumos con control de stock actual, unidad de medida, ubicación física en bodega y umbral de <em>stock mínimo</em>.</li>
+              <li><strong><code>donaciones</code> y <code>movimientos</code>:</strong> Bitácora histórica de aportaciones monetarias y en especie vinculadas a cada entrada o salida de almacén.</li>
+              <li><strong><code>ninos</code>:</strong> Registro de residentes para vincular la asignación directa de recursos.</li>
+            </ul>
+          </div>
+
+          <div>
+            <h3>Retos Técnicos Superados y Resultados</h3>
+            <ul>
+              <li><strong>Segregación de permisos (RBAC):</strong> Se implementó acceso dual desde el login para evitar alteraciones accidentales en catálogos maestros por parte del personal de captura diaria.</li>
+              <li><strong>Prevención de desabasto:</strong> Cálculo automatizado que compara <code>cantidad &lt;= stock_minimo</code> y agrupa alertas en una vista dedicada de <em>Stock bajo</em>.</li>
+              <li><strong>Impacto operativo:</strong> Eliminación del 100% de registros duplicados en libretas físicas y generación instantánea de métricas de donantes únicos e ingresos mensuales.</li>
+            </ul>
+          </div>
+        </div>
+
+        <!-- Galería de capturas reales del sistema -->
+        <div class="modal-gallery">
+          <h3>Evidencia de Módulos Implementados</h3>
+          <div class="gallery-grid">
+            <figure>
+              <img src="assets/img/casa-hogar-login.jpg" alt="Pantalla de inicio de sesión con selección de rol Administrador o Personal Operativo" loading="lazy" />
+              <figcaption>Control de acceso por rol (Administrador / Operativo)</figcaption>
+            </figure>
+            <figure>
+              <img src="assets/img/casa-hogar-inventario.jpg" alt="Tabla de inventario con búsqueda, filtros y estado de stock" loading="lazy" />
+              <figcaption>Módulo de inventario con filtros y control de stock mínimo</figcaption>
+            </figure>
+            <figure>
+              <img src="assets/img/casa-hogar-nuevo-articulo.jpg" alt="Formulario para registrar un nuevo artículo con ubicación y stock mínimo" loading="lazy" />
+              <figcaption>Alta de artículos con ubicación física en bodega</figcaption>
+            </figure>
+            <figure>
+              <img src="assets/img/casa-hogar-db.jpg" alt="Estructura de tablas relacionales en la base de datos casa_hogar_db" loading="lazy" />
+              <figcaption>Esquema relacional de 5 tablas en casa_hogar_db</figcaption>
+            </figure>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
