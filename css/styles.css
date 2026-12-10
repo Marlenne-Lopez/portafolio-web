@@ -908,7 +908,126 @@ img {
   font-size: 0.8rem;
   color: var(--text-secondary);
 }
+/* ==========================================================================
+   SECCIÓN SOBRE MÍ Y TARJETA TEMÁTICA SAGA EMPÍREO
+   ========================================================================== */
+.about-grid {
+  display: grid;
+  gap: 1.75rem;
+}
 
+.about-story-card {
+  background: var(--bg-surface);
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-lg);
+  padding: 1.75rem;
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.about-story-card h3 {
+  font-family: var(--font-display);
+  font-size: 1.3rem;
+  color: var(--purple-lavender);
+}
+
+.about-story-card p {
+  color: var(--text-secondary);
+  font-size: 0.95rem;
+}
+
+.personal-values {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin-top: auto;
+  padding-top: 0.75rem;
+}
+
+.personal-values span {
+  font-family: var(--font-mono);
+  font-size: 0.76rem;
+  padding: 0.32rem 0.75rem;
+  border-radius: 999px;
+  background: rgba(168, 85, 247, 0.14);
+  border: 1px solid var(--border-strong);
+  color: var(--purple-lavender);
+}
+
+.hobbies-grid {
+  display: grid;
+  gap: 1.25rem;
+}
+
+.hobby-card {
+  background: var(--bg-surface);
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-md);
+  padding: 1.4rem;
+  transition: transform var(--transition), border-color var(--transition);
+}
+
+.hobby-card:hover {
+  transform: translateY(-3px);
+  border-color: var(--border-strong);
+}
+
+.hobby-card h3 {
+  font-family: var(--font-display);
+  font-size: 1.12rem;
+  margin-bottom: 0.55rem;
+  color: var(--text-primary);
+}
+
+.hobby-card p {
+  font-size: 0.92rem;
+  color: var(--text-secondary);
+}
+
+/* Estilo especial Empíreo (Basgiath: púrpura obsidiana + acentos dorados) */
+.empyrean-card {
+  position: relative;
+  background: linear-gradient(145deg, rgba(28, 16, 48, 0.95) 0%, rgba(14, 9, 24, 0.98) 100%);
+  border: 1px solid rgba(234, 179, 8, 0.45);
+  box-shadow: 0 12px 32px rgba(0, 0, 0, 0.4), inset 0 0 24px rgba(234, 179, 8, 0.06);
+}
+
+.empyrean-card:hover {
+  border-color: #facc15;
+}
+
+.empyrean-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  color: #facc15;
+  margin-bottom: 0.75rem;
+}
+
+.empyrean-badge {
+  font-family: var(--font-mono);
+  font-size: 0.72rem;
+  letter-spacing: 0.08em;
+  padding: 0.25rem 0.65rem;
+  border-radius: 6px;
+  background: rgba(234, 179, 8, 0.12);
+  border: 1px solid rgba(234, 179, 8, 0.35);
+  color: #fde047;
+}
+
+.empyrean-card h3 {
+  color: #fef08a;
+}
+
+.empyrean-quote {
+  margin-top: 0.9rem;
+  padding-left: 0.85rem;
+  border-left: 2px solid #eab308;
+  font-style: italic;
+  font-size: 0.85rem;
+  color: #e9d5ff;
+}
 /* ==========================================================================
    MEDIA QUERIES (TABLET Y ESCRITORIO)
    ========================================================================== */
@@ -916,7 +1035,10 @@ img {
   .nav-toggle {
     display: none;
   }
-
+.about-grid {
+    grid-template-columns: 0.95fr 1.15fr;
+    align-items: stretch;
+  }
   .primary-nav {
     display: block;
     position: static;
